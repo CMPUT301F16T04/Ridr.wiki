@@ -7,6 +7,7 @@
 **Trigger:** Driver clicks button to view list of requests
 
 **Precondition(s):** 
+* Driver has logged in as driver
 * The driver has already accepted a request while online 
 * The driver goes offline.
 
