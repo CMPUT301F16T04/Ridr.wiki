@@ -14,6 +14,7 @@
 * The driver is given a list of already accepted rides
 
 **Basic Flow:**
+
 1. Driver accepts request(s) to pick up a rider 
 
 2. Driver receives confirmation they are to pick up rider
