@@ -27,4 +27,4 @@
 
 **Exceptions:**
 
-5. If driver has not accepted any requests the list will not show requests offline
+5 If driver has not accepted any requests the list will not show requests offline
