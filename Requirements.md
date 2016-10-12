@@ -31,7 +31,7 @@
 5 If driver has not accepted any requests the list will not show requests offline
 _____________________________________________________________________________________________________________________
 
-**Offline Requests Rider(for US 08.01.01):**
+**Offline Requests Rider(for US 08.02.01):**
 
 **Actor(s):** A rider
 
