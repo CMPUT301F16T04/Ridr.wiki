@@ -318,8 +318,8 @@ ________________________________________________________________________________
 
 **Exceptions:**
 
-5.1 The user entered a username that's already in use
-5.2 The user didn't enter valid contact information 
+5.1. The user entered a username that's already in use
+5.2. The user didn't enter valid contact information 
 
 ________________________________________________________________________________________________________________________
 
