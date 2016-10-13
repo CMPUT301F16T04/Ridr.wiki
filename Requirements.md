@@ -59,6 +59,37 @@ ________________________________________________________________________________
 
 ________________________________________________________________________________________________________________________
 
+** Request Status (for US 02.01.01)**
+
+**Actor(s): ** A Ridr Rider or Driver
+
+**Goal:** To see the status of a request with witch the user is involved in
+
+**Triger:** The Rider or Driver selects a request, and presses a button to view the status of the request. 
+
+**Precondition(s):**
+
+ * The user is logged in as either a driver or a rider. 
+ * The Rider or Driver is involved in at least one request. 
+ * The Rider or Driver is currently viewing the requests in which they are involved in.
+
+**Postcondition(s):**
+
+ * The status of the request is displayed. 
+
+
+**Basic Flow: **
+
+1. The user long-presses on a request.
+
+2. The system displays a contextual menu
+
+3. The user selects to see the request status
+
+4. The system displays the request's status
+
+________________________________________________________________________________________________________________________
+
 **Searching Requests List(for US 04.01.01)**
 
 **Actor(s):** A Ridr Driver
