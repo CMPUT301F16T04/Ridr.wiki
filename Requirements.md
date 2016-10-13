@@ -58,6 +58,8 @@
 * A Ridr is logged in
 
 **Postcondition(s):**
+
+* System displays all current requests
  
 **Basic Flow:**
 
