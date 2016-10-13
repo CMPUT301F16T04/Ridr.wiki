@@ -37,6 +37,26 @@
           
 ***
 
+**Current requests (for US 01.02.01)**
+
+**Actor(s): A Ridr**
+
+**Goal: To look at all current request a ridr has open.**
+
+**Trigger: A rider selects to view open requests**
+
+**Precondition(s): a Ridr is logged in**
+
+**Postcondition(s):**
+ 
+**Basic Flow:**
+
+1. Ridr selects option to view open requests
+
+2. System displays all current open requests
+
+***
+
 **Ride Completion Confirmation (for US 0.1.07.01)**
 
 **Actor(s):** A Ridr Rider
