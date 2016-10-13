@@ -8,14 +8,14 @@
 
 **Precondition(s):**
 
-*Rider is at location
-*Rider is logged in as rider
+ *Rider is at location
+ *Rider is logged in as rider
 
 **Postcondition(s):**
 
-*Payment is is processed
-*Rider is confirmed that the ride has been completed
-*Rider cannot complete ride a second time
+ *Payment is is processed
+ *Rider is confirmed that the ride has been completed
+ *Rider cannot complete ride a second time
 
 **Basic Flow:**
 
@@ -29,7 +29,7 @@ ________________________________________________________________________________
 
 **Confirm Driver (for US 01.08.01)**
 
-**Actor(s): ** A Ridr Rider
+**Actor(s):** A Ridr Rider
 
 **Goal:** Confirm the acceptance of a driver
 
@@ -37,12 +37,12 @@ ________________________________________________________________________________
 
 **Precondition(s):**
 
-*At least one Driver has accepted the request
-*User has received a notification that a Driver has accepted the request
+ *At least one Driver has accepted the request
+ *User has received a notification that a Driver has accepted the request
 
 **Postcondition(s):**
 
-*Once a driver has been confirmed, no more drivers can be confirmed
+ *Once a driver has been confirmed, no more drivers can be confirmed
 
 
 **Basic Flow: **
