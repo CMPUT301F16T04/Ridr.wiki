@@ -26,8 +26,7 @@
 **Exceptions:**
 
 4. If there are no users soliciting rides, there will be no rides to sort by geolocation
-  _____________________________________________________________________________________________________________________
-
+  ______________________________________________________________________________________________________________
 **Searching Requests List(for US 04.02.01)**
 
 **Actor(s):** A Ridr Driver
