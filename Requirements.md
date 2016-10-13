@@ -300,6 +300,8 @@ ________________________________________________________________________________
 
 **Precondition(s):**
 
+ * The app is installed
+ * The device is is connected to the internet
 
 **Postcondition(s):**
 
