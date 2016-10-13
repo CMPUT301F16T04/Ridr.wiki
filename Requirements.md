@@ -189,9 +189,9 @@
 
 **Basic Flow:**
 
-1. System prompts user to confirm drop-off
+1. System prompts user to confirm they were dropped-off
 
-2. Ridr confirms drop-off
+2. Ridr confirms they were dropped-off
 
 3. System displays estimate of fair to ridr
 
