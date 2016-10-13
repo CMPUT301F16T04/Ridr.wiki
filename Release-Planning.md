@@ -1,4 +1,4 @@
-**What should be done for Project Part 4:**  
+## **What should be done for Project Part 4:**  
 
 **Requests**  
 US 01.01.01
@@ -62,9 +62,9 @@ As a driver, I want to be notified if my ride offer was accepted. Importance: 2
 
 
 
-**What we can defer until Project Part 5:**  
+##**What we can defer until Project Part 5:**  
 
-Offline behavior
+**Offline behavior**  
 US 08.01.01
 As an driver, I want to see requests that I already accepted while offline.
 
