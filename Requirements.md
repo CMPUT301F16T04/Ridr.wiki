@@ -179,9 +179,9 @@
 
 * A ridr is logged in
 
-**Postcondition(s): 
+**Postcondition(s):**
 
-* A ridr confirms payment**
+* A ridr confirms payment
 
 **Basic Flow:**
 
