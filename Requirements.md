@@ -1,3 +1,32 @@
+**Ride Completion Confirmation (for US 0.1.07.01)**
+
+**Actor(s):** rider
+
+**Goal:** to allow the rider to pay for the ride
+
+**Trigger:** Rider presses button to complete ride
+
+**Precondition(s):**
+
+*Rider is at location
+*Rider is logged in as rider
+
+**Postcondition(s):**
+
+*payment is is processed
+*rider is confirmed that the ride has been completed
+*rider cannot complete ride a second time
+
+**Basic Flow:**
+
+1.rider presses the button to complete ride
+
+2. system displays a message confirming completion
+
+3. button to complete ride is no longer visible
+
+________________________________________________________________________________________________________________________
+
 **Searching Requests List(for US 04.01.01)**
 
 **Actor(s):** A Ridr Driver
