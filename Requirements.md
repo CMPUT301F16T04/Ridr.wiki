@@ -1,6 +1,6 @@
 **Ride Completion Confirmation (for US 0.1.07.01)**
 
-**Actor(s):** rider
+**Actor(s):** A Ridr Rider
 
 **Goal:** to allow the rider to pay for the ride
 
