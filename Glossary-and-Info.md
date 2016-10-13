@@ -5,7 +5,9 @@ App almost functions like Uber: www.uber.com
 * Ridr: Someone who requests a ride.  
 * Driver: Someone who gives a ride to a Ridr.  
 * User: Both a Ridr and/or a Drivr. Basically somebody who uses the app.  
-* Request: Ride request made by rider before accepted can have multiple drivers confirm.  
+* Request: Ride request made by rider before accepted by a driver. Can have multiple drivers confirm.  
+* Accepting: Drivr accepts a request.
+* Confirmation: Ridr confirms a Drivr for a request.
 * Ride: Driver and Rider must accept each other for this to happen.  
 * Device: Thing you're using to access the app.  
 * System: The app itself.  
