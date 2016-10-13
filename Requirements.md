@@ -71,17 +71,17 @@
 
 **Notification of acceptance (for US 01.03.01)**
 
-**Actor:** A Ridr
+**Actor(s):** A Ridr
 
-**Goal:** To receive notification when a request has been accepted
+**Goal(s):** To receive notification when a request has been accepted
 
 **Trigger:** A ridr's request has been accepted
 
 **Precondition(s):** 
 
-* A ridr is logged into the system, 
+* A ridr is logged into the system
 
-* A ridr is currently connected to the system, 
+* A ridr is currently connected to the system 
 
 * A ridr has selected his pick-up and drop-off locations
 
@@ -94,6 +94,8 @@
 1. Ridr confirms their request.
 
 2. System sends a notification to ridr once one or more drivrs have accepted request
+
+***
 
 **Cancelling requests (for US 01.04.01)**
 
