@@ -8,8 +8,8 @@
 
 **Precondition(s):**
 
- *Rider is at location
- *Rider is logged in as rider
+ * Rider is at location
+ * Rider is logged in as rider
 
 **Postcondition(s):**
 
