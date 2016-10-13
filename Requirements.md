@@ -256,7 +256,7 @@ ________________________________________________________________________________
 
 **Request Status (for US 02.01.01)**
 
-**Actor(s): ** A Ridr Rider or Driver
+**Actor(s):** A Ridr Rider or Driver
 
 **Goal:** To see the status of a request with witch the user is involved in
 
