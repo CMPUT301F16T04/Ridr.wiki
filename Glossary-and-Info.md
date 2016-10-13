@@ -8,3 +8,4 @@ App almost functions like Uber: www.uber.com
 * Request: Ride request made by rider before accepted can have multiple drivers confirm.  
 * Ride: Driver and Rider must accept each other for this to happen.  
 * Device: Thing you're using to access the app.  
+* System: The app itself.  
