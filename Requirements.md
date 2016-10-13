@@ -26,7 +26,9 @@
 **Exceptions:**
 
 4. If there are no users soliciting rides, there will be no rides to sort by geolocation
-  ______________________________________________________________________________________________________________
+
+***
+
 **Searching Requests List(for US 04.02.01)**
 
 **Actor(s):** A Ridr Driver
@@ -123,7 +125,7 @@
 
 3. If the driver has not accepted any requests, and had them approved by a user, there will be no pending requests for them to view
 
-  _____________________________________________________________________________________________________________________
+***
 
 **Accepting Requests List(for US 05.03.01)**
 
@@ -151,7 +153,8 @@
 **Exceptions:**
 
 3. If the driver does not have any pending or completed requests, there will be none displayed, and therefore no user acceptance state visible
-  _____________________________________________________________________________________________________________________
+
+***
 
 **Accepting Requests List(for US 05.04.01)**
 
