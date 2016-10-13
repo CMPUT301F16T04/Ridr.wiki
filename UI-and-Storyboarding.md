@@ -1,2 +1,4 @@
-Link to the UI and Storyboarding diagram:  Link goes here to finalized version
-[[docs/UIScreens.png]]
+The UI 
+
+
+![](https://github.com/CMPUT301F16T04/Ridr/blob/master/docs/UIScreens.png)
