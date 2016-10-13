@@ -329,14 +329,23 @@ ________________________________________________________________________________
 **Exceptions:**
 
 6.1. The passwords do not match
-6.1.1 The system displays na error message
+
+6.1.1 The system displays an error message
+
 6.1.2 User tries again
+
 7.1. The user entered a username that's already in use
+
 7.1.1 System displays error message
+
 7.1.2 System redirects user to the username text field
+
 7.2. The user didn't enter valid contact information 
+
 7.2.1 System displays an error message
+
 7.2.2 System redirects user to the contact information text field
+
 
 ________________________________________________________________________________________________________________________
 
@@ -366,11 +375,17 @@ ________________________________________________________________________________
 
 3. The user changes the contact information they wish to change
 
-2. The user presses a button to confirm the changes
+4. The user presses a button to confirm the changes
+
+5. The System displays confirmation of changes
 
 **Exceptions:**
 
-4. The user didn't enter valid contact information 
+4.1. The user didn't enter valid contact information 
+
+4.2. The system displays an error message
+
+4.3. The system redirects the user to the contact information text field
 
 ________________________________________________________________________________________________________________________
 
