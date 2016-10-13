@@ -352,3 +352,65 @@ ________________________________________________________________________________
 3 Driver must leave app on and authenticated to be able to make requests offline
 
 _____________________________________________________________________________________________________________________
+
+**Ride Location Rider(for US 10.01.01):**
+
+**Actor(s):** A rider
+
+**Goal:** To allow the rider to specify the start and end locations on a map for request
+
+**Trigger:** Rider enters start and end location
+
+**Precondition(s):** 
+* Rider has logged in as a rider
+
+**Postcondition(s):** 
+* The start and end locations are displayed on the map
+
+**Basic Flow:**
+
+1. Rider logs in
+
+2. Rider specifies the start location to be picked up by entering start address
+
+3. Rider specifies destination by entering destination address
+
+4. Start and destination are displayed on the map
+
+**Exceptions:**
+
+2 Location must be in area Ridr operates
+
+3 Location must be in area Ridr operates
+
+_____________________________________________________________________________________________________________________
+
+**Ride Location Driver(for US 10.02.01):**
+
+**Actor(s):** A driver
+
+**Goal:** To allow the driver to see the start and end locations for a request on the map
+
+**Trigger:** Driver clicks on a request
+
+**Precondition(s):** 
+* Driver has logged in as a driver
+
+**Postcondition(s):** 
+* The start and end locations are displayed on the map
+
+**Basic Flow:**
+
+1. Driver logs in
+
+2. Driver looks at the list of requests
+
+3. Driver clicks on a request
+
+4. Start and destination are displayed on the map of the new activity
+
+**Exceptions:**
+
+2 Must be requests made to look at
+
+_____________________________________________________________________________________________________________________
