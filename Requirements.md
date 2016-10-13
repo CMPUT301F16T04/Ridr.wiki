@@ -13,17 +13,49 @@
 
 **Postcondition(s):**
 
-*payment is is processed
-*rider is confirmed that the ride has been completed
-*rider cannot complete ride a second time
+*Payment is is processed
+*Rider is confirmed that the ride has been completed
+*Rider cannot complete ride a second time
 
 **Basic Flow:**
 
-1.rider presses the button to complete ride
+1. Rider presses the button to complete ride
 
-2. system displays a message confirming completion
+2. System displays a message confirming completion
 
-3. button to complete ride is no longer visible
+3. Button to complete ride is no longer visible
+
+________________________________________________________________________________________________________________________
+
+**Confirm Driver (for US 01.08.01)**
+
+**Actor(s): ** A Ridr Rider
+
+**Goal:** Confirm the acceptance of a driver
+
+**Triger:** Rider presses button to view Drivers who have accepted the request
+
+**Precondition(s):**
+
+*At least one Driver has accepted the request
+*User has received a notification that a Driver has accepted the request
+
+**Postcondition(s):**
+
+*Once a driver has been confirmed, no more drivers can be confirmed
+
+
+**Basic Flow: **
+
+1. System displays a list of drivers who have accepted the ride request
+
+2. User long-presses on the driver
+ 
+3. System displays a contextual menu
+
+4. user selects "confirm" to confirm the acceptance
+
+5. system brings the rider to a different view
 
 ________________________________________________________________________________________________________________________
 
