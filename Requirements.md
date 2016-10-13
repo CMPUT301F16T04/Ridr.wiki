@@ -6,11 +6,18 @@
 
 **Trigger:** A ridr chooses to start a new request
 
-**Precondition:** a ridr is logged in
+**Precondition:** 
 
-**Postcondition(s):** System confirms ridr's choice, System records users request 
+* A ridr is logged in
+
+**Postcondition(s):** 
+
+* System confirms ridr's choice 
+
+* System records users request 
 
 **Basic Flow:**
+
 1. Ridr selects request ride
 
 2. System prompts user for pick-up locations
@@ -22,6 +29,7 @@
 5. User selects a drop-off location
 
 **Exception:**
+
 2.1 Ridr enters location that doesn't exist
 
 2.2 System warns user location doesn't exist
@@ -45,11 +53,14 @@
 
 **Trigger:** A rider selects to view open requests
 
-**Precondition(s):** a Ridr is logged in
+**Precondition(s):** 
+
+* A Ridr is logged in
 
 **Postcondition(s):**
  
 **Basic Flow:**
+
 1. Ridr selects option to view open requests
 
 2. System displays all current open requests
@@ -64,11 +75,20 @@
 
 **Trigger:** A ridr's request has been accepted
 
-**Precondition(s):** a ridr is logged into the system, a ridr is currently connected to the system, a ridr has selected his pick-up and drop-off locations
+**Precondition(s):** 
 
-**Postcondition(s):** A ridr confirms or rejects the request
+* A ridr is logged into the system, 
+
+* A ridr is currently connected to the system, 
+
+* A ridr has selected his pick-up and drop-off locations
+
+**Postcondition(s):** 
+
+* A ridr confirms or rejects the request
 
 **Basic Flow:**
+
 1. Ridr confirms their request.
 
 2. System sends a notification to ridr once one or more drivrs have accepted request
@@ -81,11 +101,20 @@
 
 **Trigger:** A ridr cancels a request
 
-**Precondition(s):** a ridr is logged into the system, a ridr has atleast one open request
+**Precondition(s):** 
 
-**Postcondition(s):** system removes request, a drivr who was confirmed for request can no longer see request
+* A ridr is logged into the system
+
+* Ridr has atleast one open request
+
+**Postcondition(s):** 
+
+* System removes request 
+
+* A drivr who confirmed request can no longer see request
 
 **Basic Flow:**
+
 1. Ridr selects to see all open requests
 
 2. System displays all open requests
@@ -110,11 +139,20 @@
 
 **Trigger:** A ridr selects drivrs info
 
-**Precondition(s):** a ridr is logged into the system, a ridr has atleast one request, atleast one request has been accepted by a drivr
+**Precondition(s):** 
 
-**Postcondition(s):** a ridr talks to a drivr
+* A ridr is logged into the system
+
+* A ridr has atleast one request
+
+* At least one request has been accepted by a drivr
+
+**Postcondition(s):** 
+
+* A ridr talks to a drivr
 
 **Basic Flow:**
+
 1. A ridr selects an accepted request
 
 2. System displays request
@@ -135,11 +173,18 @@
 
 **Trigger:** Ridr has reached drop off location
 
-**Precondition(s):** a ridr has been dropped off, a ridr is logged in
+**Precondition(s):** 
 
-**Postcondition(s): a ridr confirms payment**
+* A ridr has been dropped off
+
+* A ridr is logged in
+
+**Postcondition(s): 
+
+* A ridr confirms payment**
 
 **Basic Flow:**
+
 1. System prompts user to confirm drop-off
 
 2. Ridr confirms drop-off
