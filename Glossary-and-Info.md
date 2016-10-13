@@ -9,3 +9,7 @@ App almost functions like Uber: www.uber.com
 * Ride: Driver and Rider must accept each other for this to happen.  
 * Device: Thing you're using to access the app.  
 * System: The app itself.  
+* Profile: Unique to each user, contains user information.  
+* Username: Unique to each user, identifies the user.
+* Password: A key that goes along with a username, unlocks access to use a certain profile. Both a username and the correct password are needed to log into a certain profile.  
+* Map: Map of your area that displays start and end locations of request.  
