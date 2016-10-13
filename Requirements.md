@@ -13,9 +13,9 @@
 
 **Postcondition(s):**
 
- *Payment is is processed
- *Rider is confirmed that the ride has been completed
- *Rider cannot complete ride a second time
+ * Payment is is processed
+ * Rider is confirmed that the ride has been completed
+ * Rider cannot complete ride a second time
 
 **Basic Flow:**
 
@@ -37,12 +37,12 @@ ________________________________________________________________________________
 
 **Precondition(s):**
 
- *At least one Driver has accepted the request
- *User has received a notification that a Driver has accepted the request
+ * At least one Driver has accepted the request
+ * User has received a notification that a Driver has accepted the request
 
 **Postcondition(s):**
 
- *Once a driver has been confirmed, no more drivers can be confirmed
+ * Once a driver has been confirmed, no more drivers can be confirmed
 
 
 **Basic Flow: **
