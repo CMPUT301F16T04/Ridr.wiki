@@ -1,3 +1,42 @@
+**Rider Request ride (for US 01.01.01)**
+
+**Actor(s):** A Ridr
+
+**Goal:** To request a ride between two locations
+
+**Trigger:** A ridr chooses to start a new request
+
+**Precondition:** a ridr is logged in
+
+**Postcondition(s):** System confirms ridr's choice, System records users request 
+
+**Basic Flow:**
+1. Ridr selects request ride
+
+2. System prompts user for pick-up locations
+
+3. User enters pick-up location
+
+4. System prompts user for drop-off location
+
+5. User selects a drop-off location
+
+**Exception:**
+2.1 Ridr enters location that doesn't exist
+
+2.2 System warns user location doesn't exist
+
+2.3 Return to 2
+
+3.1 Ridr enters location that doesn't exist
+
+3.2 System warns user location doesn't exist
+
+3.3 Return to 3
+
+
+
+
 **Ride Completion Confirmation (for US 0.1.07.01)**
 
 **Actor(s):** A Ridr Rider
