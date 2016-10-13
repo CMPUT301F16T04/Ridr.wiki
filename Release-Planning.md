@@ -66,17 +66,17 @@ As a driver, I want to be notified if my ride offer was accepted. Importance: 2
 
 **Offline behavior**  
 US 08.01.01  
-As an driver, I want to see requests that I already accepted while offline.
+As an driver, I want to see requests that I already accepted while offline. Importance: 3  
 
 US 08.02.01  
-As a rider, I want to see requests that I have made while offline.
+As a rider, I want to see requests that I have made while offline. Importance: 3  
 
 US 08.03.01  
-As a rider, I want to make requests that will be sent once I get connectivity again.
+As a rider, I want to make requests that will be sent once I get connectivity again. Importance: 3  
 
 
 US 08.04.01  
-As a driver, I want to accept requests that will be sent once I get connectivity again.
+As a driver, I want to accept requests that will be sent once I get connectivity again. Importance: 3  
 
 
 **Location**  
