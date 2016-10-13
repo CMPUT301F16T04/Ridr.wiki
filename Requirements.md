@@ -228,7 +228,7 @@ ________________________________________________________________________________
 
 **Goal:** Confirm the acceptance of a driver
 
-**Triger:** Rider presses button to view Drivers who have accepted the request
+**Trigger:** Rider presses button to view Drivers who have accepted the request
 
 **Precondition(s):**
 
@@ -240,7 +240,7 @@ ________________________________________________________________________________
  * Once a driver has been confirmed, no more drivers can be confirmed
 
 
-**Basic Flow: **
+**Basic Flow:**
 
 1. System displays a list of drivers who have accepted the ride request
 
@@ -254,13 +254,13 @@ ________________________________________________________________________________
 
 ________________________________________________________________________________________________________________________
 
-** Request Status (for US 02.01.01)**
+**Request Status (for US 02.01.01)**
 
 **Actor(s): ** A Ridr Rider or Driver
 
 **Goal:** To see the status of a request with witch the user is involved in
 
-**Triger:** The Rider or Driver selects a request, and presses a button to view the status of the request. 
+**Trigger:** The Rider or Driver selects a request, and presses a button to view the status of the request. 
 
 **Precondition(s):**
 
@@ -273,7 +273,7 @@ ________________________________________________________________________________
  * The status of the request is displayed. 
 
 
-**Basic Flow: **
+**Basic Flow:**
 
 1. The user long-presses on a request.
 
@@ -282,6 +282,103 @@ ________________________________________________________________________________
 3. The user selects to see the request status
 
 4. The system displays the request's status
+
+________________________________________________________________________________________________________________________
+
+
+**User Profile (for US 03.01.01)**
+
+**Actor(s):** A Ridr user
+
+**Goal:** Create a profile with a unique username and contact information
+
+**Trigger:** The user presses on a button to create an account
+
+**Precondition(s):**
+
+
+**Postcondition(s):**
+
+ * The account has a unique username
+ * The account saves the user's contact information
+ * The user is logged into the account
+
+
+**Basic Flow:**
+
+1. The user presses on a button to create an account
+
+2. The system displays text entry fields for the user name and contact information
+
+3. The user enters a username
+
+4. The user enters their contact information
+
+5. The user presses a button to confirm their account
+
+**Exceptions:**
+
+5.1 The user entered a username that's already in use
+5.2 The user didn't enter valid contact information 
+
+________________________________________________________________________________________________________________________
+
+**Edit Profile (for US 03.02.01)**
+
+**Actor(s):** A Ridr user
+
+**Goal:** To edit contact information
+
+**Trigger:** The user presses a button to edit their contact information
+
+**Precondition(s):**
+
+ * The user is logged into their account
+ * The user can only edit their own contact information
+
+**Postcondition(s):**
+
+ * The new contact information is saved
+
+
+**Basic Flow:**
+
+1. The user presses a button to edit their contact information
+
+2. The system displays the user's contact information in editable text fields
+
+3. The user changes the contact information they wish to change
+
+2. The user presses a button to confirm the changes
+
+**Exceptions:**
+
+4. The user didn't enter valid contact information 
+
+________________________________________________________________________________________________________________________
+
+**Show Contact information (for US 03.03.01)**
+
+**Actor(s):** A Ridr user
+
+**Goal:** To see the contact information of another user
+
+**Trigger:** The user preses on another user's username
+
+**Precondition(s):**
+
+ * The user is logged in
+ * Another user's username is displayed
+
+**Postcondition(s):**
+
+ * The contact information of the selected user is displayed
+
+**Basic Flow:**
+
+1. The user presses on another user's username
+
+2. The system displays the selected user's contact information
 
 ________________________________________________________________________________________________________________________
 
