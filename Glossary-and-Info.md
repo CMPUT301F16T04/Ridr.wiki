@@ -2,12 +2,12 @@ App almost functions like Uber: www.uber.com
 
 **Terms Used:**  
 
-* Ridr: Someone who requests a ride.  
-* Drivr: Someone who gives a ride to a Ridr.  
-* User: Both a Ridr and/or a Drivr. Basically somebody who uses the app.  
+* Rider: Someone who requests a ride.  
+* Driver: Someone who gives a ride to a Rider.  
+* User: Both a Rider and/or a Driver. Basically somebody who uses the app.  
 * Request: Ride request made by rider before accepted by a driver. Can have multiple drivers confirm.  
-* Accepting: Drivr accepts a request.
-* Confirmation: Ridr confirms a Drivr for a request.
+* Accepting: Driver accepts a request.
+* Confirmation: Rider confirms a Driver for a request.
 * Ride: Driver and Rider must accept each other for this to happen.  
 * Device: Thing you're using to access the app.  
 * System: The app itself.  
