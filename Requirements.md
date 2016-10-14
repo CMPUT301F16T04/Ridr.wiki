@@ -490,10 +490,6 @@ ________________________________________________________________________________
 
 3. Driver views open request(s) sorted by geo-location
 
-**Exceptions:**
-
-4. If there are no users soliciting rides, there will be no rides to sort by geolocation
-
 ***
 
 **<a name="14"></a>14. Searching Requests List(for US 04.02.01)**
@@ -525,16 +521,14 @@ ________________________________________________________________________________
 
 **Exceptions:**
 
-5. If there are no users soliciting rides, there will be no rides to sort by keyword
+3.1 If a driver inputs a keyword that doesn't exist or is invalid, no matching results will be shown 
 
-6. If a driver inputs a keyword that doesn't exist, no matching results will be shown 
-
-7. If a driver does not input any text, no matching results will be shown
+3.2 Driver is given a "no results" found message, and asked to search again
   _____________________________________________________________________________________________________________________
 
 **<a name="15"></a>15. Accepting Requests List(for US 05.01.01)**
 
-**Actor(s):** A Driver
+**Actor(s):** A Driver, a user
 
 **Goal:** To allow a Driver to want to accept a request they agree with, and accept payment upon completion
 
@@ -557,12 +551,7 @@ ________________________________________________________________________________
 
 3. Driver picks up the User, and drives them to their destination 
 
-**Exceptions:**
-4. If there are no users soliciting rides, there will be no rides to accept
-
-5. If two drivers accept the same ride, at the same time, they may both be authorized to pick up the user
-
-6. If the User's credit card is declined, the driver will not be paid
+4. Driver receives payment, and user is charged 
   _____________________________________________________________________________________________________________________
 
 **<a name="16"></a>16. Accepting Requests List(for US 05.02.01)**
@@ -619,13 +608,15 @@ ________________________________________________________________________________
 
 **Exceptions:**
 
-3. If the driver does not have any pending or completed requests, there will be none displayed, and therefore no user acceptance state visible
+2.1 If the driver does not have any pending or completed requests, there will be none displayed, and therefore no user acceptance state visible
+
+2.2 A "No rides accepted or completed" message will be displayed
 
 ***
 
 **<a name="18"></a>18. Accepting Requests List(for US 05.04.01)**
 
-**Actor(s):** A Driver, a Rider
+**Actor(s):** A Driver, a User
 
 **Goal:** To allow a Driver to be notified when one of their offered rides is accepted
 
@@ -646,6 +637,8 @@ ________________________________________________________________________________
 1. Rider views open offers
 
 2. Rider confirms acceptance from a Driver
+
+3. Rider is notified of Driver's acceptance
 
 **Exceptions:**
 
