@@ -1,24 +1,24 @@
 **1. Rider Request ride (for US 01.01.01)**
 
-**Actor(s):** A Ridr
+**Actor(s):** A Rider
 
 **Goal:** To request a ride between two locations
 
-**Trigger:** A ridr chooses to start a new request
+**Trigger:** A rider chooses to start a new request
 
 **Precondition:** 
 
-* A ridr is logged in
+* A rider is logged in
 
 **Postcondition(s):** 
 
-* System confirms ridr's choice 
+* System confirms rider's choice 
 
 * System records users request 
 
 **Basic Flow:**
 
-1. Ridr selects request ride
+1. Rider selects request ride
 
 2. System prompts user for pick-up locations
 
@@ -30,13 +30,13 @@
 
 **Exception:**
 
-2.1 Ridr enters location that doesn't exist
+2.1 Rider enters location that doesn't exist
 
 2.2 System warns user location doesn't exist
 
 2.3 Return to 2
 
-3.1 Ridr enters location that doesn't exist
+3.1 Rider enters location that doesn't exist
 
 3.2 System warns user location doesn't exist
 
@@ -47,15 +47,15 @@
 
 **2. Current requests (for US 01.02.01)**
 
-**Actor(s):** A Ridr
+**Actor(s):** A Rider
 
-**Goal:** To look at all current request a ridr has open.
+**Goal:** To look at all current request a rider has open.
 
 **Trigger:** A rider selects to view open requests
 
 **Precondition(s):** 
 
-* A Ridr is logged in
+* A Rider is logged in
 
 **Postcondition(s):**
 
@@ -63,7 +63,7 @@
  
 **Basic Flow:**
 
-1. Ridr selects option to view open requests
+1. Rider selects option to view open requests
 
 2. System displays all current open requests
 
@@ -71,45 +71,45 @@
 
 **3. Notification of acceptance (for US 01.03.01)**
 
-**Actor(s):** A Ridr
+**Actor(s):** A Rider
 
 **Goal(s):** To receive notification when a request has been accepted
 
-**Trigger:** A ridr's request has been accepted
+**Trigger:** A rider's request has been accepted
 
 **Precondition(s):** 
 
-* A ridr is logged into the system
+* A rider is logged into the system
 
-* A ridr is currently connected to the system 
+* A rider is currently connected to the system 
 
-* A ridr has selected his pick-up and drop-off locations
+* A rider has selected his pick-up and drop-off locations
 
 **Postcondition(s):** 
 
-* A ridr confirms or rejects the request
+* A rider confirms or rejects the request
 
 **Basic Flow:**
 
-1. Ridr confirms their request.
+1. Rider confirms their request.
 
-2. System sends a notification to ridr once one or more drivrs have accepted request
+2. System sends a notification to rider once one or more drivrs have accepted request
 
 ***
 
 **4. Cancelling requests (for US 01.04.01)**
 
-**Actor:** A Ridr
+**Actor:** A Rider
 
 **Goal:** To cancel a request
 
-**Trigger:** A ridr cancels a request
+**Trigger:** A rider cancels a request
 
 **Precondition(s):** 
 
-* A ridr is logged into the system
+* A rider is logged into the system
 
-* Ridr has atleast one open request
+* Rider has atleast one open request
 
 **Postcondition(s):** 
 
@@ -119,17 +119,17 @@
 
 **Basic Flow:**
 
-1. Ridr selects to see all open requests
+1. Rider selects to see all open requests
 
 2. System displays all open requests
 
-3. Ridr selects request they wish to cancel
+3. Rider selects request they wish to cancel
 
 4. System displays the selected request
 
-5. Ridr cancels request
+5. Rider cancels request
 
-6. System moves ridr back to all open request
+6. System moves rider back to all open request
 
 7. Cancelled request is no longer visible
 
@@ -137,63 +137,63 @@
 
 **5. Contacting Drivr (for US 01.05.01)**
 
-**Actor:** A Ridr, A Drivr
+**Actor:** A Rider, A Drivr
 
 **Goal:** To contact a drivr who has accepted request
 
-**Trigger:** A ridr selects drivrs info
+**Trigger:** A rider selects drivrs info
 
 **Precondition(s):** 
 
-* A ridr is logged into the system
+* A rider is logged into the system
 
-* A ridr has atleast one request
+* A rider has atleast one request
 
 * At least one request has been accepted by a drivr
 
 **Postcondition(s):** 
 
-* A ridr talks to a drivr
+* A rider talks to a drivr
 
 **Basic Flow:**
 
-1. A ridr selects an accepted request
+1. A rider selects an accepted request
 
 2. System displays request
 
-3. Ridr selects drivr who accepted request
+3. Rider selects drivr who accepted request
 
 4. System displays drivr contact info
 
-5. A ridr phones or emails drivr
+5. A rider phones or emails drivr
 
 ***
 
 **6. Estimate of fare (for US 01.06.01)**
 
-**Actor:** A Ridr
+**Actor:** A Rider
 
 **Goal:** To have an estimate of a fair to offer to drivr
 
-**Trigger:** Ridr has reached drop off location
+**Trigger:** Rider has reached drop off location
 
 **Precondition(s):** 
 
-* A ridr has been dropped off
+* A rider has been dropped off
 
-* A ridr is logged in
+* A rider is logged in
 
 **Postcondition(s):**
 
-* A ridr confirms payment
+* A rider confirms payment
 
 **Basic Flow:**
 
 1. System prompts user to confirm they were dropped-off
 
-2. Ridr confirms they were dropped-off
+2. Rider confirms they were dropped-off
 
-3. System displays estimate of fair to ridr
+3. System displays estimate of fare to rider
 
 ***
 
