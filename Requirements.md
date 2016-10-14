@@ -173,7 +173,7 @@
 
 **Actor:** A Rider
 
-**Goal:** To have an estimate of a fair to offer to driver
+**Goal:** To have an estimate of a fare to offer to driver
 
 **Trigger:** Rider has selects pick up and drop off locations
 
