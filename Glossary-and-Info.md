@@ -8,19 +8,19 @@
 
 * Request: Ride request made by rider before accepted by a driver. Can have multiple drivers confirm.
 
-* Accepting: Driver accepts a request.
+* Accepting: A Driver proposes that they may complete the request.
 
-* Confirmation: Rider confirms a Driver for a request.
+* Confirmation: Rider agrees to start a ride contract with the Driver.
 
-* Ride: Driver and Rider must accept each other for this to happen.
+* Ride: a contract between a Rider and a Driver about payment, pickup location, and drop-off location.
 
-* Device: Thing you're using to access the app.
+* Device: The machine with which either a user or driver use to interact with the system.
 
 * System: The app itself.
 
-* Profile: Unique to each user, contains user information.
+* Profile: A description of the user which must include a username, email, and phone number.
 
-* Username: Unique to each user, identifies the user.
+* Username: A unique name to attached to a user.
 
 * Password: A key that goes along with a username, unlocks access to use a certain profile. Both a username and the correct password are needed to log into a certain profile.
 
