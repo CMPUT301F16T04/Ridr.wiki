@@ -16,7 +16,7 @@
 
 * Device: The machine with which either a user or driver use to interact with the system.
 
-* System: The app itself.
+* System: The internal logic and graphical interface with which users interact to setup requests, rides, payments, completion of rides.
 
 * Profile: A description of the user which must include a username, email, and phone number.
 
