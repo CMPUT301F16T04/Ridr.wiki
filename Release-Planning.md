@@ -1,9 +1,3 @@
-**Importance deadlines:**  
-Importance 1 = Be done it by October 24  
-Importance 2 = Be done it by November 14  
-Importance 3 = Be done it by November 28  
-
-
 ## **What should be done for Project Part 4:**  
 
 **Requests**  
