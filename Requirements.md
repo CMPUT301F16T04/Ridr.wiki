@@ -631,7 +631,7 @@ ________________________________________________________________________________
 
 **Exceptions:**
 
-5 If driver has not accepted any requests the list will not show requests offline
+5.1 If driver has not accepted any requests the list will not show requests offline
 _____________________________________________________________________________________________________________________
 
 **20. Offline Requests List Rider(for US 08.02.01):**
@@ -664,7 +664,7 @@ ________________________________________________________________________________
 
 **Exceptions:**
 
-5 If rider has no current requests the list will be empty
+5.1 If rider has no current requests the list will be empty
 
 _____________________________________________________________________________________________________________________
 
@@ -698,9 +698,13 @@ ________________________________________________________________________________
 
 **Exceptions:**
 
-3 Rider must leave app on and authenticated to be able to make requests offline
+3.1 Rider must leave app on and authenticated to be able to make requests offline
 
-4 If no location or destination set user receives error message to set location or destination
+3.2 If start app offline will not be able to login and make requests
+
+4.1 No location or destination set 
+
+4.2 user receives error message to set location or destination
 
 _____________________________________________________________________________________________________________________
 
@@ -736,7 +740,9 @@ ________________________________________________________________________________
 
 **Exceptions:**
 
-3 Driver must leave app on and authenticated to be able to make requests offline
+3.1 Driver must leave app on and authenticated to be able to make requests offline
+
+3.2 If start app offline will not be able to login and make requests
 
 _____________________________________________________________________________________________________________________
 
@@ -766,9 +772,13 @@ ________________________________________________________________________________
 
 **Exceptions:**
 
-2 Location must be in area Ridr operates
+2.1 Location must be in area Ridr operates
 
-3 Location must be in area Ridr operates
+2.2 Will be prompted to enter a valid location
+
+3.1 Location must be in area Ridr operates
+
+3.2 Will be prompted to enter a valid location
 
 _____________________________________________________________________________________________________________________
 
@@ -798,6 +808,6 @@ ________________________________________________________________________________
 
 **Exceptions:**
 
-2 Must be requests made to look at
+2.1 If there are no requests made the list of requests will be empty
 
 _____________________________________________________________________________________________________________________
