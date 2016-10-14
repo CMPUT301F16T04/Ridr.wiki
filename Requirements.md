@@ -1,4 +1,4 @@
-**1. Rider Request ride (for US 01.01.01)**
+**1. Rider Request Ride (for US 01.01.01)**
 
 **Actor(s):** A Rider
 
@@ -6,7 +6,7 @@
 
 **Trigger:** A rider chooses to start a new request
 
-**Precondition:** 
+**Precondition(s):** 
 
 * A rider is logged in
 
@@ -45,7 +45,7 @@
           
 ***
 
-**2. Current requests (for US 01.02.01)**
+**2. Current Requests (for US 01.02.01)**
 
 **Actor(s):** A Rider
 
@@ -69,7 +69,7 @@
 
 ***
 
-**3. Notification of acceptance (for US 01.03.01)**
+**3. Notification of Acceptance (for US 01.03.01)**
 
 **Actor(s):** A Rider
 
@@ -97,9 +97,9 @@
 
 ***
 
-**4. Cancelling requests (for US 01.04.01)**
+**4. Cancelling Requests (for US 01.04.01)**
 
-**Actor:** A Rider
+**Actor(s):** A Rider
 
 **Goal:** To cancel a request
 
@@ -109,13 +109,13 @@
 
 * A rider is logged into the system
 
-* Rider has atleast one open request
+* Rider has at least one open request
 
 **Postcondition(s):** 
 
 * System removes request 
 
-* A drivr who confirmed request can no longer see request
+* A driver who confirmed request can no longer see request
 
 **Basic Flow:**
 
@@ -135,25 +135,25 @@
 
 ***
 
-**5. Contacting Drivr (for US 01.05.01)**
+**5. Contacting Driver (for US 01.05.01)**
 
-**Actor:** A Rider, A Drivr
+**Actor(s):** A Rider, A Driver
 
-**Goal:** To contact a drivr who has accepted request
+**Goal:** To contact a driver who has accepted request
 
-**Trigger:** A rider selects drivrs info
+**Trigger:** A rider selects driver's info
 
 **Precondition(s):** 
 
 * A rider is logged into the system
 
-* A rider has atleast one request
+* A rider has at least one request
 
-* At least one request has been accepted by a drivr
+* At least one request has been accepted by a driver
 
 **Postcondition(s):** 
 
-* A rider talks to a drivr
+* A rider talks to a driver
 
 **Basic Flow:**
 
@@ -161,25 +161,25 @@
 
 2. System displays request
 
-3. Rider selects drivr who accepted request
+3. Rider selects driver who accepted request
 
-4. System displays drivr contact info
+4. System displays driver contact info
 
-5. A rider phones or emails drivr
+5. A rider phones or emails driver
 
 ***
 
-**6. Estimate of fare (for US 01.06.01)**
+**6. Estimate of Fare (for US 01.06.01)**
 
 **Actor:** A Rider
 
-**Goal:** To have an estimate of a fair to offer to drivr
+**Goal:** To have an estimate of a fair to offer to driver
 
-**Trigger:** Rider has reached drop off location
+**Trigger:** Rider has selects pick up and drop off locations
 
 **Precondition(s):** 
 
-* A rider has been dropped off
+* A rider has selected pick up and drop off locations
 
 * A rider is logged in
 
@@ -189,9 +189,9 @@
 
 **Basic Flow:**
 
-1. System prompts user to confirm they were dropped-off
+1. System prompts user to confirm pick up and drop off location
 
-2. Rider confirms they were dropped-off
+2. Rider confirms
 
 3. System displays estimate of fare to rider
 
