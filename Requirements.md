@@ -1,4 +1,7 @@
-**1. Rider Request Ride (for US 01.01.01)**
+**Index**
+1. [Rider Request Ride (for US 01.01.01)](#1)
+***
+**<a name="1"></a>1. Rider Request Ride (for US 01.01.01)**
 
 **Actor(s):** A Rider
 
