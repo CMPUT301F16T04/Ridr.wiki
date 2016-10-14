@@ -207,9 +207,9 @@
 
 **<a name="7"></a>7. Ride Completion Confirmation (for US 0.1.07.01)**
 
-**Actor(s):** A Ridr Rider
+**Actor(s):** A Rider
 
-**Goal:** to allow the rider to pay for the ride
+**Goal:** To allow the rider to pay for the ride
 
 **Trigger:** Rider presses button to complete ride
 
@@ -236,7 +236,7 @@ ________________________________________________________________________________
 
 **<a name="8"></a>8. Confirm Driver (for US 01.08.01)**
 
-**Actor(s):** A Ridr Rider
+**Actor(s):** A Rider
 
 **Goal:** Confirm the acceptance of a driver
 
@@ -268,7 +268,7 @@ ________________________________________________________________________________
 
 **<a name="9"></a>9. Request Status (for US 02.01.01)**
 
-**Actor(s):** A Ridr Rider or Driver
+**Actor(s):** A Rider or Driver
 
 **Goal:** To see the status of a request with witch the user is involved in
 
@@ -300,7 +300,7 @@ ________________________________________________________________________________
 
 **<a name="10"></a>10. User Profile (for US 03.01.01)**
 
-**Actor(s):** A Ridr user
+**Actor(s):** A User
 
 **Goal:** Create a profile with a unique username and contact information
 
@@ -359,7 +359,7 @@ ________________________________________________________________________________
 
 **<a name="11"></a>11. Edit Profile (for US 03.02.01)**
 
-**Actor(s):** A Ridr user
+**Actor(s):** A User
 
 **Goal:** To edit contact information
 
@@ -399,7 +399,7 @@ ________________________________________________________________________________
 
 **<a name="12"></a>12. Show Contact information (for US 03.03.01)**
 
-**Actor(s):** A Ridr user
+**Actor(s):** A User
 
 **Goal:** To see the contact information of another user
 
@@ -424,7 +424,7 @@ ________________________________________________________________________________
 
 **<a name="13"></a>13. Searching Requests List(for US 04.01.01)**
 
-**Actor(s):** A Ridr Driver
+**Actor(s):** A Driver
 
 **Goal:** To allow a Driver to browse and search for open requests by geo-location
 
@@ -455,7 +455,7 @@ ________________________________________________________________________________
 
 **<a name="14"></a>14. Searching Requests List(for US 04.02.01)**
 
-**Actor(s):** A Ridr Driver
+**Actor(s):** A Driver
 
 **Goal:** To allow a Driver to browse and search for open requests by keyword
 
@@ -491,7 +491,7 @@ ________________________________________________________________________________
 
 **<a name="15"></a>15. Accepting Requests List(for US 05.01.01)**
 
-**Actor(s):** A Ridr Driver
+**Actor(s):** A Driver
 
 **Goal:** To allow a Driver to want to accept a request they agree with, and accept payment upon completion
 
@@ -504,7 +504,7 @@ ________________________________________________________________________________
 
 **Postcondition(s):** 
 
-* The driver has completed a ride, and has had the agreed upon funds transfered to his account
+* The driver has completed a ride, and has had the agreed upon funds transferred to his account
 
 **Basic Flow:**
 
@@ -524,7 +524,7 @@ ________________________________________________________________________________
 
 **<a name="16"></a>16. Accepting Requests List(for US 05.02.01)**
 
-**Actor(s):** A Ridr Driver
+**Actor(s):** A Driver
 
 **Goal:** To allow a Driver to view a list of rides that they have accepted, and are pending. As well as each request with its description, and locations.
 
@@ -553,7 +553,7 @@ ________________________________________________________________________________
 
 **17. Accepting Requests List(for US 05.03.01)**
 
-**Actor(s):** A Ridr Driver
+**Actor(s):** A Driver
 
 **Goal:** To allow a Driver to check the state of an accepted (on the part of the driver) ride. To view if a user has accepted a ride offered by a Driver
 
@@ -582,16 +582,16 @@ ________________________________________________________________________________
 
 **18. Accepting Requests List(for US 05.04.01)**
 
-**Actor(s):** A Ridr Driver, a Ridr User
+**Actor(s):** A Driver, a Rider
 
 **Goal:** To allow a Driver to be notified when one of their offered rides is accepted
 
-**Trigger:** User accepts a ride offered to them by a driver
+**Trigger:** Rider confirms a ride acceptance by a driver
 
 **Precondition(s):** 
 
 * Driver has logged in as driver
-* User has logged in as a user
+* Rider has logged in as a rider
 * The driver has already accepted a User's open request
 
 **Postcondition(s):** 
@@ -600,9 +600,9 @@ ________________________________________________________________________________
 
 **Basic Flow:**
 
-1. User views open offers
+1. Rider views open offers
 
-2. User accepts an offer from a Driver
+2. Rider confirms acceptance from a Driver
 
 **Exceptions:**
 
@@ -611,7 +611,7 @@ ________________________________________________________________________________
 ***
 **19. Offline Requests List Driver(for US 08.01.01):**
 
-**Actor(s):** A Ridr Driver
+**Actor(s):** A Driver
 
 **Goal:** To allow the driver to view accepted ride requests while that driver is offline.
 
