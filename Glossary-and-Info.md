@@ -27,3 +27,18 @@
 * Pickup: The start location of a request.
 
 * Drop-off: The end location of a request.
+
+
+**External Links:**
+
+* GSON: https://github.com/google/gson
+
+* GSON API: https://google.github.io/gson/apidocs/com/google/gson/Gson.html
+
+* Elasticsearch: https://www.elastic.co/products/elasticsearch
+
+**Similar products:**
+
+* Uber: https://www.uber.com/en-CA/?exp=hp-c
+
+ 
