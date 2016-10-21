@@ -365,7 +365,7 @@ ________________________________________________________________________________
 
 1. The user presses on a button to create an account
 
-2. The system displays text entry fields for the username, contact information, password
+2. The system displays text entry fields for the username, contact information
 
 3. The user enters a username
 
