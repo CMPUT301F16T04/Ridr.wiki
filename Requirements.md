@@ -259,7 +259,7 @@
 **Precondition(s):**
 
  * Rider is at location
- * Rider is logged in as rider
+ * Rider is logged in
 
 **Postcondition(s):**
 
@@ -319,7 +319,7 @@ ________________________________________________________________________________
 
 **Precondition(s):**
 
- * The user is logged in as either a driver or a rider. 
+ * The user is logged
  * The Rider or Driver is involved in at least one request. 
  * The Rider or Driver is currently viewing the requests in which they are involved in.
 
@@ -365,25 +365,16 @@ ________________________________________________________________________________
 
 1. The user presses on a button to create an account
 
-2. The system displays text entry fields for the username, contact information, password, and password confirmation
+2. The system displays text entry fields for the username, contact information, password
 
 3. The user enters a username
 
 4. The user enters their contact information
 
-5. The user enters a password
-
-6. The user confirms the password by entering it again
-
-7. The user presses a button to confirm their account
+5. The user presses a button to confirm their account
 
 **Exceptions:**
 
-6.1. The passwords do not match
-
-6.1.1 The system displays an error message
-
-6.1.2 User tries again
 
 7.1. The user entered a username that's already in use
 
@@ -475,7 +466,7 @@ ________________________________________________________________________________
 
 **Precondition(s):** 
 
-* Driver has logged in as driver
+* Driver has logged in
 * There are users in the area that have open requests
 
 **Postcondition(s):** 
@@ -502,7 +493,7 @@ ________________________________________________________________________________
 
 **Precondition(s):** 
 
-* Driver has logged in as driver
+* Driver has logged in
 * There are users in the area that have open requests
 
 **Postcondition(s):** 
@@ -536,7 +527,7 @@ ________________________________________________________________________________
 
 **Precondition(s):** 
 
-* Driver has logged in as driver
+* Driver has logged in
 * There are users in the area that have open requests
 
 **Postcondition(s):** 
@@ -564,7 +555,7 @@ ________________________________________________________________________________
 
 **Precondition(s):** 
 
-* Driver has logged in as driver
+* Driver has logged in
 * The driver has already accepted 1+ requests, and had them approved by the user
 
 **Postcondition(s):** 
@@ -593,7 +584,7 @@ ________________________________________________________________________________
 
 **Precondition(s):** 
 
-* Driver has logged in as driver
+* Driver has logged in
 * The driver has already accepted 1+ request(s)
 
 **Postcondition(s):** 
@@ -624,8 +615,8 @@ ________________________________________________________________________________
 
 **Precondition(s):** 
 
-* Driver has logged in as driver
-* Rider has logged in as a rider
+* Driver has logged in
+* Rider has logged in 
 * The driver has already accepted a User's open request
 
 **Postcondition(s):** 
@@ -654,7 +645,7 @@ ________________________________________________________________________________
 **Trigger:** Driver clicks button to view list of requests
 
 **Precondition(s):** 
-* Driver has logged in as driver
+* Driver has logged in
 * The driver has already accepted a request while online 
 * The driver goes offline.
 
@@ -687,7 +678,7 @@ ________________________________________________________________________________
 **Trigger:** Rider clicks button to view requested rides
 
 **Precondition(s):** 
-* Rider has logged in as rider
+* Rider has logged in
 * The rider has already made requests while offline
 * The rider goes offline.
 
@@ -721,7 +712,7 @@ ________________________________________________________________________________
 **Trigger:** Rider sets location and destination and clicks new request button
 
 **Precondition(s):** 
-* Rider has logged in as rider
+* Rider has logged in
 
 **Postcondition(s):** 
 * Request is sent when user becomes online
@@ -762,7 +753,7 @@ ________________________________________________________________________________
 **Trigger:** Driver picks a request to accept while offline and presses the accept button
 
 **Precondition(s):** 
-* Driver has logged in as a driver
+* Driver has logged in
 * Driver has received a list of requests
 
 **Postcondition(s):** 
@@ -799,7 +790,7 @@ ________________________________________________________________________________
 **Trigger:** Rider enters start and end location
 
 **Precondition(s):** 
-* Rider has logged in as a rider
+* Rider has logged in
 
 **Postcondition(s):** 
 * The start and end locations are displayed on the map
@@ -835,7 +826,7 @@ ________________________________________________________________________________
 **Trigger:** Driver clicks on a request
 
 **Precondition(s):** 
-* Driver has logged in as a driver
+* Driver has logged in
 
 **Postcondition(s):** 
 * The start and end locations are displayed on the map
