@@ -216,7 +216,9 @@
 
 4. System displays driver contact info
 
-5. A rider phones or emails driver
+5. A rider presses on either the driver's phone number or email
+
+6. If the rider pressed on the driver's phone number, then the system opens up a phone app with the driver's phone number dialed. If the rider pressed the the driver's email, then the system opens up an email app with the driver's email in the address bar. 
 
 ***
 
