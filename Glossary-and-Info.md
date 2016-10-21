@@ -22,8 +22,6 @@
 
 * Username: A unique name to attached to a user.
 
-* Password: A key that goes along with a username, unlocks access to use a certain profile. Both a username and the correct password are needed to log into a certain profile.
-
 * Map: a visual indication of your current location that may display start and end locations of a request or a ride.
 
 * Pickup: The start location of a request.
