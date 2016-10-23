@@ -1,3 +1,13 @@
+## **Weekly Plan to get the User Stories Requirements done:**
+**Oct. 23 - 29:** Add and See Ride Requests, Estimate of Fair, Confirm Completion of Ride, Confirm Driver, Add User Profile, Driver Accept Ride Request, Driver Sees Acceptance **(US 01.01.01, 01.02.01, 01.06.01, 01.07.01, 01.08.01, 03.01.01, 05.01.01, 05.03.01)**  
+**Oct. 30 - Nov. 5:** Search by Keyword, Driver View Pending Requests **(US 04.02.01, 05.02.01)**   
+**Nov. 6 - 12 (Reading Week):** Notify Request and Offer Accepted, Cancel Requests, User Contact Info, **(US 01.03.01, 01.04.01, 01.05.01, 03.03.01, 05.04.01)**  
+**Nov. 14:** Project Part 4 due  
+**Nov. 13 - 19:** Edit Contact info, Ride Request statuses, geo-location **(US 3.02.01, 2.01.01, 4.01.01, 10.01.01, 10.02.01)**  
+**Nov. 20 - 28:** Our Requirement Cluster, and Offline Capability **(US 8.01.01 - 8.04.01)**  
+**Nov. 28:** Project Part 5 due  
+
+
 ## **What should be done for Project Part 4:**  
 
 **Requests**  
