@@ -1,4 +1,4 @@
-*A section for outlining ambiguities in user stories that we'll need to bring up to Abrams at a later date*
+*A section for outlining ambiguities in user stories that we'll need to bring up to Abram at a later date*
 
 1. Fare estimation, how do fares actually work in the system? Are they something that are created at the same time the request is? Or at the completion of a ride?
 
