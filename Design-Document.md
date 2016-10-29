@@ -31,3 +31,7 @@ Things to define:
 4) Container padding and margins
 
 5) Container alignment
+
+6) Standard activity view
+
+- Linear layout
