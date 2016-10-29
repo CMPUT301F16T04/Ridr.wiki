@@ -23,7 +23,11 @@ ii) Non-editable:
 Things to define:
 
 1) Minimum Container height and width
+
 2) Standard font-size
+
 3) Font colour
+
 4) Container padding and margins
+
 5) Container alignment
