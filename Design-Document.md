@@ -1,26 +1,18 @@
-* Layout Guideline
-** Container types:
+# Layout Guideline<a id="sec-1" name="sec-1"></a>
 
-*** All containers:
+## Container types:<a id="sec-1-1" name="sec-1-1"></a>
 
-    * Attributes
+### All containers:<a id="sec-1-1-1" name="sec-1-1-1"></a>
 
-      + Margin left: 10dp
+-   Attributes
+    -   Margin left: 10dp
+    -   Margin right: 10dp
+    -   Font size: 18sp
+    -   Background color: @color/primary<sub>colour</sub>
+    -   Margin top: 5dp
 
-      + Margin right: 10dp
+### Edit text:<a id="sec-1-1-2" name="sec-1-1-2"></a>
 
-      + Font size: 18sp
-
-      + Background color: @color/primary_colour
-
-      + Margin top: 5dp
-
-*** Edit text:
-
-    * Attributes:
-
-      + Padding top: 10dp
-
-      + Padding bottom: 10dp
-
-      + Margin bottom: 10dp
+-   Attributes:
+    -   Padding top: 10dp
+    -   Padding bottom: 10dp
