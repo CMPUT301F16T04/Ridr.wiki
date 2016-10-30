@@ -8,7 +8,7 @@
     -   Margin left: 10dp
     -   Margin right: 10dp
     -   Font size: 18sp
-    -   Background color: @color/primary<sub>colour</sub>
+    -   Background color: @color/primary_colour
     -   Margin top: 5dp
 
 ### Edit text:<a id="sec-1-1-2" name="sec-1-1-2"></a>
