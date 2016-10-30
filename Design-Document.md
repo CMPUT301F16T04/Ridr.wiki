@@ -1,5 +1,11 @@
 # Layout Guideline<a id="sec-1" name="sec-1"></a>
-
+## Colors:
+- Primary
+    - #ffffff
+- Secondary
+    - #8e4497
+- Tertiary
+    - #e35e69
 ## Container types:<a id="sec-1-1" name="sec-1-1"></a>
 
 ### All containers:<a id="sec-1-1-1" name="sec-1-1-1"></a>
