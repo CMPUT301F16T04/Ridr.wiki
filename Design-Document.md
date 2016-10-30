@@ -1,37 +1,14 @@
-1. Fonts:
-
-- White fonts for non editable containers
-
-- Black fonts with white backgrounds for all editable containers
-
-2. Containers types: 
-
-i) Editable
-
-- Background colour: white
-
-- Font-size: standard
-
-
-ii) Non-editable:
-
-- Background colour: primary
-
-- Font-size: standard
-
-
-Things to define:
-
-1) Minimum Container height and width
-
-2) Standard font-size
-
-3) Font colour
-
-4) Container padding and margins
-
-5) Container alignment
-
-6) Standard activity view
-
-- Linear layout
+* Layout Guideline
+** Container types:
+*** All containers:
+    * Attributes
+      + Margin left: 10dp
+      + Margin right: 10dp
+      + Font size: 18sp
+      + Background color: @color/primary_colour
+      + Margin top: 5dp
+*** Edit text:
+    * Attributes:
+      + Padding top: 10dp
+      + Padding bottom: 10dp
+      + Margin bottom: 10dp
