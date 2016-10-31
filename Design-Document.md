@@ -3,7 +3,7 @@
 - Primary
     - #ffffff
 - Secondary
-    - #8e4497
+    - <span style="background-color:rgb(142, 68, 151)">#8e4497</span>
 - Tertiary
     - #e35e69
 
