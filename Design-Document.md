@@ -3,9 +3,11 @@
 - Primary
     - #ffffff
 - Secondary
-    - <span style="background-color:rgb(142, 68, 151)">#8e4497</span>
+    - #8e4497
+    ![Primary Colour](https://github.com/CMPUT301F16T04/Ridr/blob/master/docs/Colours/%238e4497.png)
 - Tertiary
     - #e35e69
+    ![Secondary Colour](https://github.com/CMPUT301F16T04/Ridr/blob/master/docs/Colours/%23e35e69.png)
 
 ## Container types:<a id="sec-1-1" name="sec-1-1"></a>
 
