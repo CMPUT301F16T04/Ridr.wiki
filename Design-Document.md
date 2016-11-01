@@ -27,3 +27,17 @@
 -   Attributes:
     -   Padding top: 10dp
     -   Padding bottom: 10dp
+
+###Button:<a id="sec-1-1-3" name="sec-1-1-2"></a>
+
+-   Attributes:
+    - height: 50dp
+    - width: 250dp
+    - Background color: @color/tertiary_colour
+    - text color: @color/primary_colour
+
+###Toggle Button:<a id="sec-1-1-4" name="sec-1-1-2"></a>
+
+-   Attributes (all same as button except width) :
+    - width: 100dp
+
