@@ -5,3 +5,5 @@
 2. Once a request has been agreed upon by both Driver and Rider (ie a ride is made), can it be cancelled?
 
 4. What is the difference between the geolocation and keyword?
+
+5. When a Rider requests a ride, should they specify they want the time they want to be picked up?
