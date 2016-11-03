@@ -6,4 +6,4 @@
 
 4. What is the difference between the geolocation and keyword?
 
-5. When a Rider requests a ride, should they specify they want the time they want to be picked up?
+5. When a Rider requests a ride, should they specify the time they want to be picked up?
