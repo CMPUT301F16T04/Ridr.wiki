@@ -18,7 +18,7 @@
 -   Attributes
     -   Margin left: 10dp
     -   Margin right: 10dp
-    -   Font size: 18sp
+    -   Font size: 20sp
     -   Background color: @color/primary_colour
     -   Margin top: 5dp
 
