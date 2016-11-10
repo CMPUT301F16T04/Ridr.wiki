@@ -36,8 +36,3 @@
     - Background color: @color/tertiary_colour
     - text color: @color/primary_colour
 
-###Toggle Button:<a id="sec-1-1-4" name="sec-1-1-2"></a>
-
--   Attributes:
-    - Padding top: 50dp
-    - Padding bottom: 50dp
