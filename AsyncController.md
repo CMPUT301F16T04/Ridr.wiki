@@ -17,9 +17,15 @@
 
                 System.out.println(driver2.getID());
 
-# AsyncController.Create 
+# AsyncController().Create 
 This method will be used to create an instance of a class to be stored in the elasticsearch database, assuming that the class is tracked by us in elasticsearch. The syntax for usage is as follows:
                 
 
                 AsyncController().create(String className, String instanceUUID, Json classInstance);
 Note: Json classInstance is typically defined as Gson().toJson(classInstance))
+
+# AsyncController().getAllFromIndexFiltered
+This method will be used to query an index for all entries containing a matching value for a specified variable, assuming that the class and variable exist in elastic search. The syntax for usage is as follows:
+
+
+                AsyncController().getAllFromIndexFiltered(String className, String indexVariable,String variableSearchedFor)
