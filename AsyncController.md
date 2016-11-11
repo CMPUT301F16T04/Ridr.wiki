@@ -1,3 +1,6 @@
+# Important Notes
+All asynchronous activities should be done from the 
+
 # Examples of different ways to use Async controller and how to build returned items
 
 
@@ -29,3 +32,26 @@ This method will be used to query an index for all entries containing a matching
 
 
                 AsyncController().getAllFromIndexFiltered(String className, String indexVariable,String variableSearchedFor)
+Note: This function returns a JsonArray
+
+# AsyncController().getAllFromIndex
+This method will be used to query an index for all entries contained in the specified index. The syntax for usage is as follows:
+
+
+                AsyncController().getAllFromIndex(String indexName);
+Note: This function returns a single JsonObject
+
+# AsyncController().get
+This method will return the first instance of a class with a matching variable, typically UUID will be used
+    
+
+               AsyncController().get(String className, String variableName, String variableValue, Class c);
+Note: c will typically have the value of className.class
+
+# Creating a class from an AsyncController Call
+To create a class using one of the above AsnycController methods, the following pattern should be followed, where
+
+
+               //To create a single object; for JsonArrays just iterate through the array and call
+               // the same new Gson().fromJson() on each Json
+               ClassName c = new Gson().fromJson(new AsyncController().get(String className, String variableName, String variableValue, Class c);
