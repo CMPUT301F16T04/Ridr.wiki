@@ -1,4 +1,5 @@
-Examples of different ways to use Async controller and how to build returned items
+# Examples of different ways to use Async controller and how to build returned items
+
 
                 Vehicle vehicle = new Vehicle(1994, "chevy", "truck");
 
@@ -15,3 +16,8 @@ Examples of different ways to use Async controller and how to build returned ite
                 System.out.println(driver.equals(driver));
 
                 System.out.println(driver2.getID());
+
+# AsyncController.Create 
+This method will be used to create an instance of a class to be stored in the elasticsearch database, assuming that the class is tracked by us in elasticsearch. The syntax for usage is as follows:
+`AsyncController().create(String className, String instanceUUID, Json classInstance);`
+Note: Json classInstance is typically defined as Gson().toJson(classInstance))
