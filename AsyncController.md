@@ -1,5 +1,5 @@
 # Important Notes
-All asynchronous activities should be done from the 
+All asynchronous tasks should be done from the AsyncController class. Please ask Mack or Justin if you need help adding new queries to the AsyncDatabaseController or AsyncController
 
 # Examples of different ways to use Async controller and how to build returned items
 
