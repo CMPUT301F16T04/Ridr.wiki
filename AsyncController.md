@@ -39,7 +39,7 @@ This method will be used to query an index for all entries contained in the spec
 
 
                 AsyncController().getAllFromIndex(String indexName);
-Note: This function returns a single JsonObject
+Note: This function returns a single JsonArray
 
 # AsyncController().get
 This method will return the first instance of a class with a matching variable, typically UUID will be used
