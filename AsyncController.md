@@ -27,6 +27,15 @@ This method will be used to create an instance of a class to be stored in the el
                 AsyncController().create(String className, String instanceUUID, Json classInstance);
 Note: Json classInstance is typically defined as Gson().toJson(classInstance))
 
+This method can also be used to update the existing data. An example is as follows:
+
+        AsyncController con = new AsyncController();
+        String driverId = "somePreExistingId";
+        Driver driver = new Gson().fromJson(con.get("user", "id", driverId), Driver.class);
+        driver.setName("newName");
+        con.create("user", driver.getID().toString(), new Gson().toJson(driver));
+
+
 # AsyncController().getAllFromIndexFiltered
 This method will be used to query an index for all entries containing a matching value for a specified variable, assuming that the class and variable exist in elastic search. The syntax for usage is as follows:
 
