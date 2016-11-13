@@ -14,7 +14,7 @@ All asynchronous tasks should be done from the AsyncController class. Please ask
 
                 System.out.println(new AsyncController().getAllFromIndex("user"));
 
-                User driver2 = new Gson().fromJson(new AsyncController().get("user", "id", driver.getID().toString());
+                User driver2 = new Gson().fromJson(new AsyncController().get("user", "id", driver.getID().toString(), User.class);
 
                 System.out.println(driver.equals(driver));
 
@@ -54,8 +54,8 @@ Note: This function returns a single JsonArray
 This method will return the first instance of a class with a matching variable, typically UUID will be used
     
 
-               AsyncController().get(String className, String variableName, String variableValue, Class c);
-Note: c will typically have the value of className.class
+               AsyncController().get(String dataClass, String attribute, String value);
+Note: className.class is used by the Gson().fromJson() method, and is the second argument after AsyncController.get()
 
 # Creating a class from an AsyncController Call
 To create a class using one of the above AsnycController methods, the following pattern should be followed, where
@@ -63,4 +63,4 @@ To create a class using one of the above AsnycController methods, the following 
 
                //To create a single object; for JsonArrays just iterate through the array and call
                // the same new Gson().fromJson() on each Json
-               ClassName c = new Gson().fromJson(new AsyncController().get(String className, String variableName, String variableValue, Class c);
+               ClassName c = new Gson().fromJson(new AsyncController().get(String dataClass, String attribute, String value), Class c);
