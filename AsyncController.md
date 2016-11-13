@@ -14,7 +14,7 @@ All asynchronous tasks should be done from the AsyncController class. Please ask
 
                 System.out.println(new AsyncController().getAllFromIndex("user"));
 
-                User driver2 = new Gson().fromJson(new AsyncController().get("user", "id", driver.getID().toString()), Driver.class);
+                User driver2 = new Gson().fromJson(new AsyncController().get("user", "id", driver.getID().toString());
 
                 System.out.println(driver.equals(driver));
 
