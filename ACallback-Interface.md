@@ -1,6 +1,6 @@
 # ACallback Interface
 
-This method is meant to be a minimalistic interpretation of the Observer pattern. Due to it's minimalism, this interface will only work when view needs to interact with the state of a single controller.
+This method is meant to be a minimalistic interpretation of the Observer pattern. Due to it's minimalism, this interface will only work when a view needs to interact with the state of a single controller.
 
 # Implementation
 
