@@ -64,3 +64,17 @@ To create a class using one of the above AsnycController methods, the following 
                //To create a single object; for JsonArrays just iterate through the array and call
                // the same new Gson().fromJson() on each Json
                ClassName c = new Gson().fromJson(new AsyncController().get(String dataClass, String attribute, String value), Class c);
+
+# Dealing with Rides and Requests
+When creating a ride/request entry in the database or when creating one of these objects after a get request, we need to treat them a little differently from Users. This is due to the limitation that we don't have access to a solid GeoPoint object in our app so we had to roll our own for these two objects.
+
+To get a JsonString of a ride or request one must simple pass in a JsonObject as an argument to a request or ride constructor.
+
+    // Grabs a single request from the database
+    JsonObject result = AsyncController.get("request", id, value);
+    // Our request and ride constructors have constructors built into them to be able to build themselves out of JSON objects.
+    Request request = new Request(result);
+
+To create a ride or request in the database, one must call the .toJson() function, which returns a JSON string of the data in the ride or request.
+    
+    JsonObject result = AsyncController.create("request", request.getID().toString, request.toJson());
