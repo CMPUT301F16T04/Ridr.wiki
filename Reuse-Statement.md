@@ -1,3 +1,6 @@
+# Note:
+The code contained in this application may be reused in accordance with the LGPL-3.0 Licence 
+
 # Code Reused from other sources:
 
 ## US 01.02.01: 
