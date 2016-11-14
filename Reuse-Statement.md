@@ -18,6 +18,11 @@ This class features heavily in the controllers, and views of Users, Riders, Driv
 * [Date and time picker fragments](http://stackoverflow.com/questions/27225815/android-how-to-show-datepicker-in-fragment)
 * [Converting street address to Lat Long](http://stackoverflow.com/questions/3574644/how-can-i-find-the-latitude-and-longitude-from-address)
 
+## US 03.01.01
+* [Formatting Phone Numbers] (http://stackoverflow.com/questions/12947620/email-address-validation-in-android-on-edittext?noredirect=1&lq=1)
+* [Making sure we have a valid date] (http://www.java2s.com/Tutorial/Java/0120__Development/CheckifaStringisavaliddate.htm)
+
+
 ## US 04.01.01
 * [Google Maps Tutorial] (https://developers.google.com/maps/documentation/android-api/map)
 
