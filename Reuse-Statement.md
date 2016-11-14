@@ -17,3 +17,6 @@ This class features heavily in the controllers, and views of Users, Riders, Driv
 ## US 01.01.01
 * [Date and time picker fragments](http://stackoverflow.com/questions/27225815/android-how-to-show-datepicker-in-fragment)
 * [Converting street address to Lat Long](http://stackoverflow.com/questions/3574644/how-can-i-find-the-latitude-and-longitude-from-address)
+
+## US 04.01.01
+* [Google Maps Tutorial] (https://developers.google.com/maps/documentation/android-api/map)
