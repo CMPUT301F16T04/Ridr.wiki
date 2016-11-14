@@ -20,3 +20,7 @@ This class features heavily in the controllers, and views of Users, Riders, Driv
 
 ## US 04.01.01
 * [Google Maps Tutorial] (https://developers.google.com/maps/documentation/android-api/map)
+
+## US 04.02.01
+* [Making Json object for testing] http://www.javased.com/?api=com.google.gson.JsonElement
+* [Using java regex] http://stackoverflow.com/questions/306880/search-for-a-regexp-in-a-java-arraylist
