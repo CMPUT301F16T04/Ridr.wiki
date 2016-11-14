@@ -26,6 +26,5 @@ This class features heavily in the controllers, and views of Users, Riders, Driv
 * [Using java regex](http://stackoverflow.com/questions/306880/search-for-a-regexp-in-a-java-arraylist)
 
 ## US 01.08.01
-*[Making a custom popup window](http://stackoverflow.com/questions/15153651/set-own-layout-in-popup-window-in-android)
-
-*[Allowing the app to transfer to a call app](http://stackoverflow.com/questions/11699819/how-do-i-get-the-dialer-to-open-with-phone-number-displayed)
+* [Making a custom popup window](http://stackoverflow.com/questions/15153651/set-own-layout-in-popup-window-in-android)
+* [Allowing the app to transfer to a call app](http://stackoverflow.com/questions/11699819/how-do-i-get-the-dialer-to-open-with-phone-number-displayed)
