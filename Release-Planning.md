@@ -4,8 +4,12 @@
 **Nov. 6 - 12** (Reading Week): Notify Request and Offer Accepted, Cancel Requests, User Contact Info, _(US 01.03.01, 01.04.01, 01.05.01, 03.03.01, 05.04.01)_</del>  
 
 What we have gotten done so far:  
+Adding User Profile (US 3.01.01), Add and See Ride Requests (US 01.01.01, 01.02.01), Search By Keyword (US 4.02.01), 
 
+What we are half done or working on:  
+Estimate Fare (US 1.06.01), Confirm Driver (US 1.08.01), Edit User Info (US 3.02.01), Driver Accept Ride Request (US 5.01.01), Driver search for requests by geo-location (US 4.01.01), Phone or Email user (US 1.05.01), 
 What we still need to do:  
+
 
 **Nov. 14: Project Part 4 due**  
 **Nov. 13 - 19:** Edit Contact Info, Ride Request Statuses, Geo-Location _(US 3.02.01, 2.01.01, 4.01.01, 10.01.01, 10.02.01)_  
