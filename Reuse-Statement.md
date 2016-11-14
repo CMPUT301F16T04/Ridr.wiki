@@ -1,8 +1,13 @@
 # Note:
 The code contained in this application may be reused in accordance with the LGPL-3.0 Licence 
 
-# Code Reused from other sources:
+# Code Reused From Other Sources (Classes of Particular Importance):
+## AsycController:
+This class features heavily in the controllers, and views of Users, Riders, Drivers, Requests, and Rides as it is the primary method for interacting with the ElasticSearch database. 
+[Async Task Example](http://stackoverflow.com/questions/9671546/asynctask-android-exampleA)
+[Async Task Documentation](https://developer.android.com/reference/android/os/AsyncTask.html)
 
+# Code Reused From Other Sources (Use Cases):
 ## US 01.02.01: 
 * [Custom ListView Adapter](http://stackoverflow.com/questions/8166497/custom-adapter-for-list-view)
 * [Parsing Json](http://stackoverflow.com/questions/10954815/googles-json-parsing-gson-library-whats-the-difference-between-jsonelement-an)
