@@ -7,7 +7,7 @@ What we have gotten done so far:
 Adding User Profile (US 3.01.01), Add and See Ride Requests (US 01.01.01, 01.02.01), Search By Keyword (US 4.02.01), 
 
 What we are half done or working on:  
-Estimate Fare (US 1.06.01), Confirm Driver (US 1.08.01), Edit User Info (US 3.02.01), Driver Accept Ride Request (US 5.01.01), Driver search for requests by geo-location (US 4.01.01), Phone or Email user (US 1.05.01), 
+Estimate Fare (US 1.06.01), Confirm Driver (US 1.08.01), Edit User Info (US 3.02.01), Driver Accept Ride Request (US 5.01.01), Driver Search for Requests by Geo-Location (US 4.01.01), Phone or Email user (US 1.05.01),  
 What we still need to do:  
 
 
