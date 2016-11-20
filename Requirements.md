@@ -18,7 +18,7 @@
 
 9. [Request Status (for US 02.01.01)](#9)
 
-10. [User Profile (for US 03.01.01)](#10)
+10. ~~[User Profile (for US 03.01.01)](#10)~~
 
 11. [Edit Profile (for US 03.02.01)](#11)
 
