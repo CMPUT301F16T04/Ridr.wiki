@@ -24,7 +24,7 @@
 
 12. [Show Contact information (for US 03.03.01)](#12)
 
-~~13. [Searching Requests List(for US 04.01.01)](#13)~~
+13. ~~[Searching Requests List(for US 04.01.01)](#13)~~
 
 14. [Searching Requests List(for US 04.02.01)](#14)
 
