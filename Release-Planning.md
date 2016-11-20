@@ -52,7 +52,8 @@ As a rider, I want to confirm a driver's acceptance. This allows us to choose fr
 Importance: 1  
 
 **User profile**  
-US 03.01.01  
+~~US 03.01.01~~  
+**Finished by Storm**  
 As a user, I want a profile with a unique username and my contact information.  
 Importance: 1  
 
