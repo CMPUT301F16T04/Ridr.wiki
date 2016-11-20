@@ -1,6 +1,6 @@
 **Index**
 
-1. [Rider Request Ride (for US 01.01.01)](#1)
+1. ~~[Rider Request Ride (for US 01.01.01)](#1)~~
 
 2. [Current Requests (for US 01.02.01)](#2)
 
@@ -10,7 +10,7 @@
 
 5. [Contacting Driver (for US 01.05.01)](#5)
 
-6. [Estimate of Fare (for US 01.06.01)](#6)
+6. ~~[Estimate of Fare (for US 01.06.01)](#6)~~
 
 7. [Ride Completion Confirmation (for US 0.1.07.01)](#7)
 
@@ -20,7 +20,7 @@
 
 10. ~~[User Profile (for US 03.01.01)](#10)~~
 
-11. [Edit Profile (for US 03.02.01)](#11)
+11. ~~[Edit Profile (for US 03.02.01)](#11)~~
 
 12. [Show Contact information (for US 03.03.01)](#12)
 
