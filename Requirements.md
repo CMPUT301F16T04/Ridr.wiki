@@ -2,7 +2,7 @@
 
 1. ~~[Rider Request Ride (for US 01.01.01)](#1)~~
 
-2. [Current Requests (for US 01.02.01)](#2)
+2. [Current Requests (for US 01.02.01)](#2) Tentatively Completed. Must test/verify
 
 3. [Notification of Acceptance (for US 01.03.01)](#3)
 
