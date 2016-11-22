@@ -8,7 +8,7 @@
 
 4. [Cancelling Requests (for US 01.04.01)](#4)
 
-5. [Contacting Driver (for US 01.05.01)](#5)
+5. ~~[Contacting Driver (for US 01.05.01)](#5)~~
 
 6. ~~[Estimate of Fare (for US 01.06.01)](#6)~~
 
