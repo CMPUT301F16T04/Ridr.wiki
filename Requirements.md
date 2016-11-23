@@ -30,7 +30,7 @@
 
 15. [Accepting Requests List(for US 05.01.01)](#15)
 
-16. [Accepting Requests List(for US 05.02.01)](#16)
+16. ~~[Accepting Requests List(for US 05.02.01)](#16)~~
 
 17. [Accepting Requests List(for US 05.03.01)](#17)
 
