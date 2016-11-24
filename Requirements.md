@@ -16,6 +16,8 @@
 
 8. [Confirm Driver (for US 01.08.01)](#8)WIP
 
+Description of the driver's vehicle. US 1.09.01 WIP
+
 9. [Request Status (for US 02.01.01)](#9)
 
 10. ~~[User Profile (for US 03.01.01)](#10)~~
