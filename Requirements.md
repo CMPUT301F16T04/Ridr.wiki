@@ -321,7 +321,7 @@ ________________________________________________________________________________
 
 **Actor(s):** A Rider or Driver
 
-**Goal:** To see the status of a request with witch the user is involved in
+**Goal:** To see the status of a request with which the user is involved in
 
 **Trigger:** The Rider or Driver selects a request, and presses a button to view the status of the request. 
 
