@@ -14,7 +14,7 @@
 
 7. [Ride Completion Confirmation (for US 0.1.07.01)](#7)
 
-8. [Confirm Driver (for US 01.08.01)](#8)
+8. [Confirm Driver (for US 01.08.01)](#8)WIP
 
 9. [Request Status (for US 02.01.01)](#9)
 
@@ -28,7 +28,7 @@
 
 14. [Searching Requests List(for US 04.02.01)](#14)
 
-15. [Accepting Requests List(for US 05.01.01)](#15)
+15. [Accepting Requests List(for US 05.01.01)](#15)WIP
 
 16. ~~[Accepting Requests List(for US 05.02.01)](#16)~~
 
@@ -36,7 +36,7 @@
 
 18. [Accepting Requests List(for US 05.04.01)](#18)
 
-19. [Offline Requests List Driver(for US 08.01.01)](#19)
+19. [Offline Requests List Driver(for US 08.01.01)](#19) WIP
 
 20. [Offline Requests List Rider(for US 08.02.01)](#20)
 
