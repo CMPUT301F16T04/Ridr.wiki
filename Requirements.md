@@ -6,7 +6,7 @@
 
 3. [Notification of Acceptance (for US 01.03.01)](#3)
 
-~~4. [Cancelling Requests (for US 01.04.01)](#4)~~
+4. ~~[Cancelling Requests (for US 01.04.01)](#4)~~
 
 5. ~~[Contacting Driver (for US 01.05.01)](#5)~~
 
