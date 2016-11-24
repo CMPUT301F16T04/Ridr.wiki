@@ -32,7 +32,7 @@
 
 15. As a driver, I should be able to see the addresses of the requests. US 04.04.01
 
-16. As a driver, I should be able to search by address or nearby an address. US 04.05.01
+~~16. As a driver, I should be able to search by address or nearby an address. US 04.05.01~~
 
 15. [Accepting Requests List(for US 05.01.01)](#15)WIP
 
