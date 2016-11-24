@@ -44,11 +44,11 @@
 
 19. [Offline Requests List Driver(for US 08.01.01)](#19) WIP
 
-20. [Offline Requests List Rider(for US 08.02.01)](#20)
+20. [Offline Requests List Rider(for US 08.02.01)](#20) WIP
 
-21. [Offline Requests Rider(for US 08.03.01)](#21)
+21. [Offline Requests Rider(for US 08.03.01)](#21) WIP
 
-22. [Offline Request Accept Driver(for US 08.04.01)](#22)
+22. [Offline Request Accept Driver(for US 08.04.01)](#22) WIP
 
 23. [Ride Location Rider(for US 10.01.01)](#23)
 
