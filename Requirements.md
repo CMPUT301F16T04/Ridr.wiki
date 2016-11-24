@@ -24,7 +24,7 @@
 
 11. ~~[Edit Profile (for US 03.02.01)](#11)~~
 
-12. [Show Contact information (for US 03.03.01)](#12)
+12. [Show Contact information (for US 03.03.01)](#12) WIP
 
 13. ~~[Searching Requests List(for US 04.01.01)](#13)~~
 
