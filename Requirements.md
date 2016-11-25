@@ -12,7 +12,7 @@
 
 6. ~~[Estimate of Fare (for US 01.06.01)](#6)~~
 
-7. [Ride Completion Confirmation (for US 0.1.07.01)](#7)
+7. ~~[Ride Completion Confirmation (for US 0.1.07.01)](#7)~~
 
 8. [Confirm Driver (for US 01.08.01)](#8)WIP
 
