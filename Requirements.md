@@ -14,7 +14,7 @@
 
 7. ~~[Ride Completion Confirmation (for US 0.1.07.01)](#7)~~
 
-8. [Confirm Driver (for US 01.08.01)](#8)WIP
+8. ~~[Confirm Driver (for US 01.08.01)](#8)~~ **Tests not done yet**
 
 9. ~~Description of the driver's vehicle. US 1.09.01~~
 
@@ -34,7 +34,7 @@
 
 16. ~~As a driver, I should be able to search by address or nearby an address. US 04.05.01~~
 
-15. [Accepting Requests List(for US 05.01.01)](#15)WIP
+15. ~~[Accepting Requests List(for US 05.01.01)](#15)~~ **Tests not done yet**
 
 16. ~~[Accepting Requests List(for US 05.02.01)](#16)~~ **Tests not done yet**
 
