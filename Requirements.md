@@ -18,7 +18,7 @@
 
 9. ~~Description of the driver's vehicle. US 1.09.01~~
 
-9. [Request Status (for US 02.01.01)](#9)
+9. ~~[Request Status (for US 02.01.01)](#9)~~
 
 10. ~~[User Profile (for US 03.01.01)](#10)~~
 
@@ -38,7 +38,7 @@
 
 16. ~~[Accepting Requests List(for US 05.02.01)](#16)~~ **Tests not done yet**
 
-17. [Accepting Requests List(for US 05.03.01)](#17)
+17. ~~[Accepting Requests List(for US 05.03.01)](#17)~~
 
 18. ~~[Accepting Requests List(for US 05.04.01)](#18)~~ WIP
 
@@ -50,9 +50,9 @@
 
 22. [Offline Request Accept Driver(for US 08.04.01)](#22) WIP
 
-23. [Ride Location Rider(for US 10.01.01)](#23)
+23. ~~[Ride Location Rider(for US 10.01.01)](#23)~~
 
-24. [Ride Location Driver(for US 10.02.01)](#24)
+24. ~~[Ride Location Driver(for US 10.02.01)](#24)~~
 ***
  
 **<a name="1"></a>1. Rider Request Ride (for US 01.01.01)**
@@ -826,7 +826,7 @@ ________________________________________________________________________________
 
 _____________________________________________________________________________________________________________________
 
-**<a name="<a name="24"></a>24"></a>24. Ride Location Driver(for US 10.02.01):**
+**<a name="<a name="24"></a></a>24. Ride Location Driver(for US 10.02.01):**
 
 **Actor(s):** A driver
 
