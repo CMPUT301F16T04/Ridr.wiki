@@ -33,3 +33,7 @@ This class features heavily in the controllers, and views of Users, Riders, Driv
 ## US 01.08.01
 * [Making a custom popup window](http://stackoverflow.com/questions/15153651/set-own-layout-in-popup-window-in-android)
 * [Allowing the app to transfer to a call app](http://stackoverflow.com/questions/11699819/how-do-i-get-the-dialer-to-open-with-phone-number-displayed)
+
+## US
+
+* [Command pattern in Java](http://stackoverflow.com/questions/24234728/java-store-method-calls-in-an-array-and-execute-later)
