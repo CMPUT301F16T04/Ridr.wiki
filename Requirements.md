@@ -4,7 +4,7 @@
 
 2. [Current Requests (for US 01.02.01)](#2) Tentatively Completed. Must test/verify
 
-3. ~~[Notification of Acceptance (for US 01.03.01)](#3)~~ **Tests not done yet**
+3. ~~[Notification of Acceptance (for US 01.03.01)](#3)~~
 
 4. ~~[Cancelling Requests (for US 01.04.01)](#4)~~
 
@@ -40,7 +40,7 @@
 
 17. ~~[Accepting Requests List(for US 05.03.01)](#17)~~
 
-18. ~~[Accepting Requests List(for US 05.04.01)](#18)~~ **Tests not done yet**
+18. ~~[Accepting Requests List(for US 05.04.01)](#18)~~ 
 
 19. [Offline Requests List Driver(for US 08.01.01)](#19) WIP
 
