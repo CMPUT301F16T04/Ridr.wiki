@@ -16,11 +16,11 @@ __entry: costdistance 1.25__
 
 will display all requests that pay more than $1.25 per km
 
-__enter: University of Alberta__
+__entry: University of Alberta__
 
 Will display all requests that have a pickup or dropoff at University of Alberta
 
-__enter: Joe Smith__
+__entry: Joe Smith__
 
 Will display all requests made by Joe Smith
 
