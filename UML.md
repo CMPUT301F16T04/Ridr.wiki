@@ -1,1 +1,1 @@
-[[https://github.com/CMPUT301F16T04/Ridr/blob/master/docs/UML.svg|alt=UML]]
+[[https://github.com/CMPUT301F16T04/Ridr/blob/master/docs/UML.pmg|alt=UML]]
