@@ -1,5 +1,5 @@
 # Note:
-The code contained in this application may be reused in accordance with the LGPL-3.0 Licence 
+The code contained in this application may be reused in accordance with the [LGPL-3.0 Licence](https://opensource.org/licenses/lgpl-3.0.html) 
 
 # Code Reused From Other Sources (Classes of Particular Importance):
 ## AsycController:
