@@ -37,6 +37,8 @@
 
 * Elasticsearch: https://www.elastic.co/products/elasticsearch
 
+* Mockito (for testing async tasks): http://site.mockito.org/
+
 **Similar products:**
 
 * Uber: https://www.uber.com/en-CA/?exp=hp-c
