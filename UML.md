@@ -1,1 +1,1 @@
-![UML](https://github.com/CMPUT301F16T04/Ridr/blob/master/docs/UML.svg)
+[[https://github.com/CMPUT301F16T04/Ridr/blob/master/docs/UML.svg|alt=UML]]
