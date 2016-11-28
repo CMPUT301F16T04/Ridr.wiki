@@ -8,7 +8,9 @@ Adding User Profile (US 3.01.01), Add and See Ride Requests (US 01.01.01, 01.02.
  
 
 What we still need to do for the next iteration:  
-
+- Display the number of request that have the same start and/or end locations when a driver searches for requests. 
+- Rider should be able to pick start and end locations for a request by interacting with the map. 
+- Add user ratings. 
 
 
 **Nov. 14: Project Part 4 due**  
