@@ -28,6 +28,13 @@
 
 * Drop-off: The end location of a request.
 
+** Design Patterns Used: **
+
+* Singleton
+
+* Callbacks
+
+* Adaptor pattern
 
 **External Links:**
 
